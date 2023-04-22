@@ -1,3 +1,4 @@
+# Server Control
 ## System(針對Windows)
 
 獲取伺服器資訊,\
