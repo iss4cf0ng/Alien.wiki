@@ -1,4 +1,4 @@
-## System
+## System(針對Windows)
 
 獲取伺服器資訊,\
 有以下資訊可獲取
@@ -30,10 +30,30 @@
 ![](https://github.com/malbuffer4pt/Alien/blob/main/6.png)
 
 ***
-## Monitor
+## Monitor (針對Windows)
+屏幕監視器(不可控)，可選擇顯示器(針對有多個顯示器的Windows伺服器)\
+可顯示FPS，但要注意HTTP Request的次數會非常多。\
+如果不想太明顯直接用Screenshot也可以
+![](https://github.com/malbuffer4pt/Alien/blob/main/8.png)
 
+***
 ## Virtual Terminal
+![](https://github.com/malbuffer4pt/Alien/blob/main/2.png)
 
+***
 ## Database
+可讀取Database，目前可讀Database和對應語言如下
+| Database   | 語言    |
+|------------|-------|
+| MySQL      | php   |
+| MarinDB    | php   |
+| Access     |  直接下載 |
+| SQL Server | aspx  |
 
-## Registry
+![](https://github.com/malbuffer4pt/Alien/blob/main/3.png)
+
+***
+## Registry(針對Windows)
+相當於Windows的RegEdit
+
+![](https://github.com/malbuffer4pt/Alien/blob/main/4.png)
