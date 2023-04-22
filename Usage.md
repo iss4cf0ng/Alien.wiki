@@ -60,7 +60,7 @@
 | MySQL      | php   |
 | MarinDB    | php   |
 | Access     |  直接下載 |
-| SQL Server | aspx  |
+| SQL Server | aspx, asmx, ashx  |
 
 ![](https://github.com/malbuffer4pt/Alien/blob/main/3.png)
 
