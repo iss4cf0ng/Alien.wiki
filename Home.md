@@ -6,5 +6,14 @@ Alien是一個Webshell客戶端，\
 
 如果發現有BUG還請在issues提交
 
+## webshell語言
+- php
+- asp
+- aspx
+- asmx
+- ashx
+- jsp
+- nodejs
+
 ## 工具GUI
 ![](https://github.com/malbuffer4pt/Alien/blob/main/5.png)
