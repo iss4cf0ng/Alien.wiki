@@ -1,5 +1,10 @@
 # Main Page
 ## Check Alive
+由於shell的URL會因為各種原因而無法連上，\
+如HTTP 404, 500。或網站直接關掉等等，\
+所以才有了這個功能。\
+可以批量檢查shell是否存活。\
+可以把結果直接顯示在GUI上和保存結果，如果你有超過100個webshell，那麼你可以把thread改大一點。
 
 # Shell Configuration
 ## Add Shell
